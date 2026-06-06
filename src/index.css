@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #FFF5F5;
+  --color-foreground: #7A2033;
+  --color-primary: #DE4943;
+  --color-secondary: #A0443E;
+  --color-accent: #A0443E;
+  --color-gold: #DE4943;
+  --color-ivory: #FFF5F5;
+  --color-sand: #FADEDC;
+  --color-maroon: #7A2033;
+  --color-border: #EAC2C0;
+
+  --font-sans: "Inter", sans-serif;
+  --font-display: "Cormorant Garamond", serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --animate-fade-up: fadeUp 1s ease-out forwards;
+  --animate-marquee: marquee 20s linear infinite;
+  --animate-ken-burns: kenBurns 20s ease-out forwards;
+
+  @keyframes fadeUp {
+    0% { opacity: 0; transform: translateY(20px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes marquee {
+    0% { transform: translateX(0%); }
+    100% { transform: translateX(-100%); }
+  }
+
+  @keyframes kenBurns {
+    0% { transform: scale(1); }
+    100% { transform: scale(1.1); }
+  }
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans);
+}
