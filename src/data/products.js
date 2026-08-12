@@ -6,7 +6,7 @@ export const products = [
     price: 12500,
     description: "Lightweight, translucent, and imbued with the grace of hand-woven dreams. Our latest muslin kurta celebrates the very heart of our heritage with intricate hand embroidery.",
     badge: "Festive",
-    image: "https://picsum.photos/seed/kurta1/800/1200",
+    image: "/Collections/kurtas/1.jpg",
     rating: 4.8,
     reviews: 312
   },
@@ -17,7 +17,7 @@ export const products = [
     price: 18900,
     description: "A rich mahogany hue on pure chanderi silk, featuring delicate zari motifs. Perfect for evening occasions and festive gatherings.",
     badge: "Bestseller",
-    image: "https://picsum.photos/seed/kurta2/800/1200",
+    image: "/Collections/kurtas/2.jpg",
     rating: 4.9,
     reviews: 248
   },
@@ -28,7 +28,7 @@ export const products = [
     price: 14200,
     description: "A gentle sage green heirloom piece with subtle block printing and exquisite detailing along the neckline and cuffs.",
     badge: "New",
-    image: "https://picsum.photos/seed/kurta3/800/1200",
+    image: "/Collections/kurtas/3.jpg",
     rating: 4.6,
     reviews: 89
   },
@@ -39,7 +39,7 @@ export const products = [
     price: 42000,
     description: "Imperial Banarasi silk hand-loomed in the ancient city of Varanasi. This six-yard piece features traditional motifs woven in pure gold zari.",
     badge: "Bestseller",
-    image: "https://picsum.photos/seed/saree1/800/1200",
+    image: "/Collections/Sarees/1.jpg",
     rating: 5.0,
     reviews: 156
   },
@@ -50,7 +50,7 @@ export const products = [
     price: 16500,
     description: "Traditional Bagru block printing in deep indigo on soft cotton silk. A versatile piece that transitions beautifully from day to evening.",
     badge: "",
-    image: "https://picsum.photos/seed/saree2/800/1200",
+    image: "/Collections/Sarees/2.jpg",
     rating: 4.7,
     reviews: 112
   },
@@ -61,7 +61,7 @@ export const products = [
     price: 8500,
     description: "Bright and cheerful marigold yellow lehenga set for the little ones, featuring comfortable cotton lining and playful tassels.",
     badge: "Festive",
-    image: "https://picsum.photos/seed/kids1/800/1200",
+    image: "/Collections/Kids/1.jpg",
     rating: 4.9,
     reviews: 45
   },
@@ -72,7 +72,7 @@ export const products = [
     price: 6400,
     description: "A breezy rose pink tunic crafted from breathable summer cotton, ideal for everyday elegance.",
     badge: "New",
-    image: "https://picsum.photos/seed/tunic1/800/1200",
+    image: "/Collections/kurtas/4.jpg",
     rating: 4.5,
     reviews: 24
   },
@@ -83,8 +83,52 @@ export const products = [
     price: 8200,
     description: "Subtle block prints on a sage green background, featuring a relaxed silhouette and side slits.",
     badge: "Bestseller",
-    image: "https://picsum.photos/seed/tunic2/800/1200",
+    image: "/Collections/kurtas/5.jpg",
     rating: 4.4,
     reviews: 421
+  },
+  {
+    id: "9",
+    title: "Crimson Zari Silk Saree",
+    category: "sarees",
+    price: 38500,
+    description: "A breathtaking crimson silk saree adorned with delicate zari star motifs and a lustrous golden border. A timeless choice for weddings and celebrations.",
+    badge: "Festive",
+    image: "/Collections/Sarees/3.jpg",
+    rating: 4.9,
+    reviews: 78
+  },
+  {
+    id: "10",
+    title: "Heritage Ikat Silk Saree",
+    category: "sarees",
+    price: 29900,
+    description: "Hand-woven ikat silk in deep maroon and forest green, with intricate geometric border work. A collector's piece for the discerning connoisseur.",
+    badge: "New",
+    image: "/Collections/Sarees/4.jpg",
+    rating: 4.8,
+    reviews: 34
+  },
+  {
+    id: "11",
+    title: "Kids Festive Collection",
+    category: "kids",
+    price: 4200,
+    description: "A vibrant kids collection with a rainbow of playful colours. Comfortable cotton blend with easy-care fabric, perfect for festivals and school events.",
+    badge: "New",
+    image: "/Collections/Kids/2.jpg",
+    rating: 4.7,
+    reviews: 61
+  },
+  {
+    id: "12",
+    title: "Kids Everyday Casuals",
+    category: "kids",
+    price: 2800,
+    description: "Cheerful, durable everyday casuals for active children. Soft breathable cotton with bright prints that stay vibrant wash after wash.",
+    badge: "",
+    image: "/Collections/Kids/3.jpg",
+    rating: 4.5,
+    reviews: 93
   }
 ];

@@ -36,10 +36,10 @@ export default function Home() {
       <section ref={heroRef} className="relative h-[88vh] min-h-[640px] overflow-hidden flex items-center justify-center">
         <div className="absolute inset-0 overflow-hidden">
           <img
-            src="https://images.unsplash.com/photo-1544441893-675973e31985?q=80&w=1200&auto=format&fit=crop"
+            src="/Collections/Sarees/1.jpg"
             alt="S R Fashion Collection"
             className="w-full h-full object-cover scale-110"
-            style={{ transform: `scale(1.1) translateY(${heroOffset}px)` }}
+            style={{ transform: `scale(1.1) translateY(${heroOffset}px)`, objectPosition: 'center 20%' }}
           />
           <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-black/15 to-black/25"></div>
         </div>
@@ -134,11 +134,11 @@ export default function Home() {
           </div>
           <div className="grid grid-cols-2 md:grid-cols-5 gap-4 md:gap-6">
             {[
-              { label: 'Cotton Kurtas', cat: 'kurtas', img: 'https://picsum.photos/seed/cat1/600/600' },
-              { label: 'Silk Kurtas', cat: 'kurtas', img: 'https://picsum.photos/seed/cat2/600/600' },
-              { label: 'Festive Edit', cat: 'kids', img: 'https://picsum.photos/seed/cat3/600/600' },
-              { label: 'Silk Sarees', cat: 'sarees', img: 'https://picsum.photos/seed/cat4/600/600' },
-              { label: 'Block Prints', cat: 'new-arrivals', img: 'https://picsum.photos/seed/cat5/600/600' },
+              { label: 'Cotton Kurtas', cat: 'kurtas', img: '/Collections/kurtas/1.jpg' },
+              { label: 'Silk Kurtas', cat: 'kurtas', img: '/Collections/kurtas/3.jpg' },
+              { label: 'Festive Kids', cat: 'kids', img: '/Collections/Kids/1.jpg' },
+              { label: 'Silk Sarees', cat: 'sarees', img: '/Collections/Sarees/3.jpg' },
+              { label: 'Block Prints', cat: 'new-arrivals', img: '/Collections/kurtas/5.jpg' },
             ].map(({ label, cat, img }) => (
               <div key={label} className="group cursor-pointer" onClick={() => navigate(`/${cat}`)}>
                 <div className="aspect-square bg-ivory mb-4 overflow-hidden">
@@ -195,9 +195,9 @@ export default function Home() {
       <section className="bg-foreground text-ivory py-32 px-6">
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-20 lg:gap-28 items-center">
           <div className="relative">
-            <img src="https://picsum.photos/seed/banarasi/800/1000" alt="Banarasi silk saree" className="w-full aspect-[4/5] object-cover ring-1 ring-ivory/10" />
+            <img src="/Collections/Sarees/4.jpg" alt="Banarasi silk saree" className="w-full aspect-[4/5] object-cover ring-1 ring-ivory/10" />
             <div className="absolute -bottom-10 -right-6 md:-right-10 w-44 md:w-64 aspect-square hidden md:block">
-              <img src="https://picsum.photos/seed/macro/500/500" alt="Silk weave macro" className="w-full h-full object-cover outline outline-8 outline-foreground" />
+              <img src="/Collections/Sarees/3.jpg" alt="Silk weave macro" className="w-full h-full object-cover outline outline-8 outline-foreground" />
             </div>
           </div>
           <div className="space-y-8 animate-fade-up">
@@ -322,10 +322,10 @@ export default function Home() {
         </div>
         <div className="grid grid-cols-2 grid-rows-2 h-full min-h-[500px]">
           {[
-            { src: 'https://picsum.photos/seed/circle1/600/800', alt: 'Woman in white kurta' },
-            { src: 'https://picsum.photos/seed/circle2/600/800', alt: 'Embroidery detail' },
-            { src: 'https://picsum.photos/seed/circle3/600/800', alt: 'Artisan tools' },
-            { src: 'https://picsum.photos/seed/circle4/600/800', alt: 'Folded garments' },
+            { src: '/Collections/kurtas/1.jpg', alt: 'Woman in white kurta' },
+            { src: '/Collections/Sarees/2.jpg', alt: 'Indigo block print saree' },
+            { src: '/Collections/Kids/2.jpg', alt: 'Kids festive collection' },
+            { src: '/Collections/kurtas/2.jpg', alt: 'Chanderi silk kurta' },
           ].map(({ src, alt }) => (
             <div key={alt} className="bg-sand relative overflow-hidden group">
               <img src={src} alt={alt} className="absolute inset-0 w-full h-full object-cover grayscale transition-transform duration-1000 group-hover:scale-110" />

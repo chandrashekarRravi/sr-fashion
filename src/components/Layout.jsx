@@ -36,22 +36,24 @@ export default function Layout({ children }) {
             <Link to="/kids" className="hover:text-gold transition-colors">Kids</Link>
             <Link to="/new-arrivals" className="hover:text-gold transition-colors">New Arrivals</Link>
             <Link to="/gallery" className="hover:text-gold transition-colors">Gallery</Link>
+            {/* <Link to="/about" className="hover:text-gold transition-colors">About</Link>
+            <Link to="/contact" className="hover:text-gold transition-colors">Contact</Link> */}
           </nav>
-          <button 
-            className="lg:hidden justify-self-start text-foreground/70 hover:text-foreground transition-colors" 
+          <button
+            className="lg:hidden justify-self-start text-foreground/70 hover:text-foreground transition-colors"
             aria-label="Menu"
             onClick={() => setIsMobileMenuOpen(true)}
           >
             <Menu className="size-5" />
           </button>
-          
+
           <div className="text-center">
             <Link to="/">
-              <h1 className="font-display text-2xl md:text-3xl font-semibold tracking-tight leading-none">S R FASHION</h1>
-              <p className="text-[9px] font-mono tracking-[0.3em] uppercase opacity-60 mt-1">Tumkur, Karnataka</p>
+              <h1 className="font-display text-2xl md:text-3xl font-semibold tracking-tight leading-none">your brand</h1>
+              <p className="text-[9px] font-mono tracking-[0.3em] uppercase opacity-60 mt-1">location</p>
             </Link>
           </div>
-          
+
           <div className="flex items-center justify-end gap-5 text-foreground/70">
             <button aria-label="Search" onClick={() => setIsSearchOpen(true)} className="hover:text-foreground transition-colors">
               <Search className="size-[18px]" />
@@ -79,7 +81,7 @@ export default function Layout({ children }) {
       {isMobileMenuOpen && (
         <div className="fixed inset-0 z-[60] bg-background flex flex-col p-6 animate-fade-up">
           <div className="flex justify-between items-center mb-12">
-            <span className="font-display text-xl font-semibold tracking-tight">S R FASHION</span>
+            <span className="font-display text-xl font-semibold tracking-tight">your brnad</span>
             <button onClick={() => setIsMobileMenuOpen(false)} className="text-foreground/70 hover:text-foreground transition-colors">
               <X className="size-8" />
             </button>
@@ -90,6 +92,8 @@ export default function Layout({ children }) {
             <button onClick={() => handleMobileNav('/kids')} className="text-left hover:text-gold transition-colors">Kids</button>
             <button onClick={() => handleMobileNav('/new-arrivals')} className="text-left hover:text-gold transition-colors">New Arrivals</button>
             <button onClick={() => handleMobileNav('/gallery')} className="text-left hover:text-gold transition-colors">Gallery</button>
+            <button onClick={() => handleMobileNav('/about')} className="text-left hover:text-gold transition-colors">About</button>
+            <button onClick={() => handleMobileNav('/contact')} className="text-left hover:text-gold transition-colors">Contact</button>
             <div className="h-px w-full bg-border my-2"></div>
             <button onClick={() => handleMobileNav('/profile')} className="text-left flex items-center gap-4 hover:text-gold transition-colors">
               <User className="size-5" /> Account
@@ -120,8 +124,8 @@ export default function Layout({ children }) {
               <div className="w-full overflow-y-auto max-h-[50vh] flex flex-col gap-4">
                 {searchResults.length > 0 ? (
                   searchResults.map(product => (
-                    <div 
-                      key={product.id} 
+                    <div
+                      key={product.id}
                       onClick={() => handleSearchNavigate(product.id)}
                       className="flex items-center gap-6 p-4 hover:bg-foreground/5 cursor-pointer transition-colors border border-transparent hover:border-foreground/10"
                     >
@@ -150,44 +154,44 @@ export default function Layout({ children }) {
 
       <footer className="bg-foreground text-ivory/70 py-16 px-6">
         <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
-            <div>
-              <h2 className="font-display text-3xl text-ivory mb-6">S R FASHION</h2>
-              <p className="font-sans text-sm max-w-xs leading-relaxed">We have a huge collection for women and children. Visit us at our outlet mall in Tumkur, Karnataka.</p>
-              <div className="mt-4 space-y-2 text-sm text-ivory/60">
-                <p>MG Rd, 3rd Cross, Ward No. 18</p>
-                <p>Tumkur, Karnataka 572101</p>
-                <p>Phone: 085537 75039</p>
-              </div>
+          <div>
+            <h2 className="font-display text-3xl text-ivory mb-6"> your brand</h2>
+            <p className="font-sans text-sm max-w-xs leading-relaxed">We have a huge collection for women and children. Visit us at our outlet mall in Tumkur, Karnataka.</p>
+            <div className="mt-4 space-y-2 text-sm text-ivory/60">
+              <p>MG Rd, 3rd Cross, Ward No. 18</p>
+              <p>Tumkur, Karnataka 572101</p>
+              <p>Phone: 085537 75039</p>
             </div>
-            <div>
-              <h4 className="font-mono text-[10px] uppercase tracking-[0.2em] text-ivory mb-4">Shop</h4>
-              <ul className="space-y-3 text-sm">
-                <li><Link to="/kurtas" className="hover:text-gold transition-colors">Kurtas</Link></li>
-                <li><Link to="/sarees" className="hover:text-gold transition-colors">Sarees</Link></li>
-                <li><Link to="/kids" className="hover:text-gold transition-colors">Kids</Link></li>
-                <li><Link to="/new-arrivals" className="hover:text-gold transition-colors">New Arrivals</Link></li>
-              </ul>
+          </div>
+          <div>
+            <h4 className="font-mono text-[10px] uppercase tracking-[0.2em] text-ivory mb-4">Shop</h4>
+            <ul className="space-y-3 text-sm">
+              <li><Link to="/kurtas" className="hover:text-gold transition-colors">Kurtas</Link></li>
+              <li><Link to="/sarees" className="hover:text-gold transition-colors">Sarees</Link></li>
+              <li><Link to="/kids" className="hover:text-gold transition-colors">Kids</Link></li>
+              <li><Link to="/new-arrivals" className="hover:text-gold transition-colors">New Arrivals</Link></li>
+            </ul>
+          </div>
+          <div>
+            <h4 className="font-mono text-[10px] uppercase tracking-[0.2em] text-ivory mb-4">Support</h4>
+            <ul className="space-y-3 text-sm">
+              <li><Link to="/contact" className="hover:text-gold transition-colors">Contact Us</Link></li>
+              <li><Link to="/about" className="hover:text-gold transition-colors">About Us</Link></li>
+              <li><a href="#" className="hover:text-gold transition-colors">Shipping &amp; Returns</a></li>
+              <li><a href="#" className="hover:text-gold transition-colors">Size Guide</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4 className="font-mono text-[10px] uppercase tracking-[0.2em] text-ivory mb-4">Newsletter</h4>
+            <p className="text-sm mb-4">Subscribe to receive updates, access to exclusive deals, and more.</p>
+            <div className="flex gap-2">
+              <input type="email" placeholder="Enter your email address" className="bg-transparent border border-ivory/20 px-4 py-2 w-full text-sm outline-none focus:border-gold transition-colors" />
+              <button className="bg-ivory text-foreground px-6 py-2 text-[10px] font-mono uppercase tracking-[0.2em] hover:bg-gold hover:text-ivory transition-colors">Subscribe</button>
             </div>
-            <div>
-              <h4 className="font-mono text-[10px] uppercase tracking-[0.2em] text-ivory mb-4">Support</h4>
-              <ul className="space-y-3 text-sm">
-                <li><a href="#" className="hover:text-gold transition-colors">Contact Us</a></li>
-                <li><a href="#" className="hover:text-gold transition-colors">Shipping & Returns</a></li>
-                <li><a href="#" className="hover:text-gold transition-colors">Size Guide</a></li>
-                <li><a href="#" className="hover:text-gold transition-colors">Track Order</a></li>
-              </ul>
-            </div>
-            <div>
-              <h4 className="font-mono text-[10px] uppercase tracking-[0.2em] text-ivory mb-4">Newsletter</h4>
-              <p className="text-sm mb-4">Subscribe to receive updates, access to exclusive deals, and more.</p>
-              <div className="flex gap-2">
-                <input type="email" placeholder="Enter your email address" className="bg-transparent border border-ivory/20 px-4 py-2 w-full text-sm outline-none focus:border-gold transition-colors" />
-                <button className="bg-ivory text-foreground px-6 py-2 text-[10px] font-mono uppercase tracking-[0.2em] hover:bg-gold hover:text-ivory transition-colors">Subscribe</button>
-              </div>
-            </div>
+          </div>
         </div>
         <div className="max-w-7xl mx-auto mt-16 pt-8 border-t border-ivory/10 flex flex-col md:flex-row items-center justify-between gap-4 text-xs">
-          <p>© 2026 S R Fashion. All rights reserved.</p>
+          <p>© 2026 brand. All rights reserved.</p>
           <div className="flex gap-4">
             <a href="#" className="hover:text-gold transition-colors">Instagram</a>
             <a href="#" className="hover:text-gold transition-colors">Facebook</a>
